@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Emberfall Isle — survive the nights</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="frame">
+  <canvas id="world" width="1280" height="800"></canvas>
+
+  <div id="hud">
+    <div id="brand">EMBERFALL ISLE</div>
+    <div class="row"><span id="day-label">Day 1</span><b id="phase-label">Morning</b></div>
+    <div class="barlabel">Health</div>
+    <div class="bar"><div id="h-health"></div></div>
+    <div class="barlabel">Hunger</div>
+    <div class="bar"><div id="h-hunger"></div></div>
+    <div class="barlabel">Warmth</div>
+    <div class="bar"><div id="h-warmth"></div></div>
+    <div class="row" style="margin-top:6px"><span>Score</span><b id="h-score">0</b></div>
+  </div>
+
+  <div id="inv">
+    <div class="slot">Wood <b id="i-wood">0</b></div>
+    <div class="slot">Stone <b id="i-stone">0</b></div>
+    <div class="slot">Berries <b id="i-berry">0</b></div>
+    <div class="slot">Meat <b id="i-meat">0</b></div>
+  </div>
+
+  <div id="toast"></div>
+  <div id="hint">WASD move · hold E to gather · Q eat · click to swing your club · 1 build campfire (5 wood 3 stone) · 2 build lean-to (10 wood)</div>
+  <div id="banner" class="hidden"></div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
